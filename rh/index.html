@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RH</title>
+<meta name="theme-color" content="#1e823c">
+<meta name="apple-mobile-web-app-title" content="RH">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#1e823c;color:#fff;font-family:Arial,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+img{width:120px;height:120px;border-radius:24px}
+a{color:#fff;font-weight:bold}
+p{max-width:340px;line-height:1.4}
+</style>
+</head>
+<body>
+<img src="icon-192.png" alt="">
+<p id="msg">Abrindo...</p>
+<script>
+var EXEC = 'https://script.google.com/macros/s/AKfycbx02RrCvtsDzi_4CK55TufNww1bb0xjV_pzPAaxCAyKIazNmj2_AgXwBXeNbHJ9k7vg/exec';
+
+if (new URLSearchParams(location.search).get('instalar') === '1') {
+  document.getElementById('msg').innerHTML = 'Adicione esta página à tela inicial (menu do navegador → "Adicionar à tela inicial" / "Instalar app").<br><br><a href="' + EXEC + '?painel=1">Abrir o painel agora</a>';
+} else {
+  location.replace(EXEC + '?painel=1');
+}
+</script>
+</body>
+</html>
