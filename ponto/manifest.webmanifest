@@ -1,11 +1,11 @@
 {
-  "name": "Ponto - Hahn Bier",
+  "name": "Ponto",
   "short_name": "Ponto",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#c01e1e",
-  "theme_color": "#c01e1e",
+  "background_color": "#d35400",
+  "theme_color": "#d35400",
   "lang": "pt-BR",
   "icons": [
     {
